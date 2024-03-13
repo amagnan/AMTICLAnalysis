@@ -720,30 +720,18 @@ int exploreTSReco(){
   
   bool doDebug = false;
 
-  //std::string filePath = "D49_AllTracksters";
-  //std::string filePath = "D49_FineCalo_AMiters";
-  //std::string filePath = "D49_DevMaxMiss";
-  std::string filePath = "D49_DefSC";
+  std::string filePath = "D49";
   
-  const unsigned regIdx[5] = {0,1,4,5,6};
-  for (unsigned iR=4; iR<5; ++iR){
+  const unsigned regIdx[3] = {0,4,10};
+  for (unsigned iR=0; iR<3; ++iR){
       
     const unsigned iReg = regIdx[iR];
     std::cout << " -- Processing region " << reg[iReg] << std::endl;
     
-    double ptval[12] = {3,5,10,15,20,30,40,50,75,100,150,200};
-    const unsigned nPT = doDebug ? 1 : iReg==4 ? 7 : 12;
-    if (iReg==4 || iReg==5){
-      ptval[1] = 10;
-      ptval[2] = 20;
-      ptval[3] = 50;
-      ptval[4] = 100;
-      ptval[5] = 150;
-      ptval[6] = 200;
-    }
-    double etaval[6] = {17,19,21,23,25,27};
-    const unsigned nEta = iReg==0? 6 : 1;
-    if (iReg!=0) etaval[0] = 21;
+    double ptval[4] = {10,20,50,100};
+    const unsigned nPT = doDebug ? 1;
+
+    double etaval[3] = {17,21,27};
     
     if (doDebug) {
       ptval[0] = 50;

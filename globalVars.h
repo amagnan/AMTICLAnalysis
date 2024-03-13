@@ -27,54 +27,39 @@
 #include "standardVariables.h"
 
 
-std::string reg[8] = {
-  "CloseByPhotons","CloseByPhotonsFromVtx",
-  "CloseByPhotonsWithPU","CloseByPhotonsFromVtxWithPU",
-  "ChargedPionsFromVtx","ChargedPionsFromVtxWithPU",
-  "ElectronsFromVtx","ElectronsFromVtxWithPU"
+std::string reg[12] = {
+  "CloseByPhotons","CloseByPhotonsWithPU",
+  "CloseByPhotonsFromVtx","CloseByPhotonsFromVtxWithPU",
+  "SinglePions","ChargedPionsWithPU",
+  "SinglePionsFromVtx","ChargedPionsFromVtxWithPU",
+  "SingleElectrons","ElectronsWithPU",
+  "SingleElectronsFromVtx","ElectronsFromVtxWithPU"
 };
-std::string regShort[8] = {
-  "Unconv","FromVtx",
-  "WithPU","FromVtxWithPU",
+std::string regShort[12] = {
+  "Unconv","WithPU",
+  "FromVtx","FromVtxWithPU",
+  "Pi","PiWithPU",
   "PiFromVtx","PiFromVtxWithPU",
+  "Ele","EleWithPU",
   "EleFromVtx","EleFromVtxWithPU"
 };
 
 
 int color[12] = {1,2,3,4,6,7,8,9,kRed+2,kCyan+2,kGray,kOrange};
 
-std::string gIter[9] = {
-  "Dummy1",
-  "Dummy2",
-  "Dummy3",
-  "EM1",
-  "EM2",
-  "EM3",
-  "EM",
-  "HAD",
-  "Sim"
-  //  "EM3relax",
-  //"EMDef"
-};
-
-std::string gIterPi[17] = {
-  "Dummy1",
-  "Dummy2",
-  "Dummy3",
-  "EM1",
-  "EM2",
-  "EM3",
-  "HAD1",
-  "HAD2",
-  "HAD3",
-  "TRK1",
-  "TRK2",
-  "TRK3",
-  "TrkEM",
-  "EM",
-  "Trk",
-  "HAD",
-  "Sim"
+std::string gIter[4] = {
+  //"Dummy1",
+  //"Dummy2",
+  //"Dummy3",
+  //"EM1",
+  //"EM2",
+  //"EM3",
+  //"EM",
+  //"HAD",
+  "Sim",
+  "Merge",
+  "CLUE3DHigh",
+  "CLUE3DLow"
   //  "EM3relax",
   //"EMDef"
 };

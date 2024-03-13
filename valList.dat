@@ -1,0 +1,98 @@
+4 #RECO_En30_eta17.sumts_energy_CLUE3DHigh RECO_En30_eta17.eTotAllLC1 En30_eta17 RECO_En60_eta17.sumts_energy_CLUE3DHigh RECO_En60_eta17.eTotAllLC1 En60_eta17 RECO_En140_eta17.sumts_energy_CLUE3DHigh RECO_En140_eta17.eTotAllLC1 En140_eta17 RECO_En280_eta17.sumts_energy_CLUE3DHigh RECO_En280_eta17.eTotAllLC1 En280_eta17 eTotCLUE3D_recoOverAll1_eta17 ;E^{tot}_{CLUE3DHigh}/E^{tot}_{AllLC1};Events 26 0. 1.3 1 hist 0
+
+4 #RECO_En40_eta21.sumts_energy_CLUE3DHigh RECO_En40_eta21.eTotAllLC1 En40_eta21 RECO_En80_eta21.sumts_energy_CLUE3DHigh RECO_En80_eta21.eTotAllLC1 En80_eta21 RECO_En200_eta21.sumts_energy_CLUE3DHigh RECO_En200_eta21.eTotAllLC1 En200_eta21 RECO_En400_eta21.sumts_energy_CLUE3DHigh RECO_En400_eta21.eTotAllLC1 En400_eta21 eTotCLUE3D_recoOverAll1_eta21 ;E^{tot}_{CLUE3DHigh}/E^{tot}_{AllLC1};Events 26 0. 1.3 1 hist 0
+
+4 #RECO_En75_eta27.sumts_energy_CLUE3DHigh RECO_En75_eta27.eTotAllLC1 En75_eta27 RECO_En150_eta27.sumts_energy_CLUE3DHigh RECO_En150_eta27.eTotAllLC1 En150_eta27 RECO_En375_eta27.sumts_energy_CLUE3DHigh RECO_En375_eta27.eTotAllLC1 En375_eta27 RECO_En750_eta27.sumts_energy_CLUE3DHigh RECO_En750_eta27.eTotAllLC1 En750_eta27 eTotCLUE3D_recoOverAll1_eta27 ;E^{tot}_{CLUE3DHigh}/E^{tot}_{AllLC1};Events 26 0. 1.3 1 hist 0
+
+4 #RECO_En30_eta17.sumts_energy_Merge RECO_En30_eta17.eTotAllLC1 En30_eta17 RECO_En60_eta17.sumts_energy_Merge RECO_En60_eta17.eTotAllLC1 En60_eta17 RECO_En140_eta17.sumts_energy_Merge RECO_En140_eta17.eTotAllLC1 En140_eta17 RECO_En280_eta17.sumts_energy_Merge RECO_En280_eta17.eTotAllLC1 En280_eta17 eTotMerge_recoOverAll1_eta17 ;E^{tot}_{Merge}/E^{tot}_{AllLC1};Events 26 0. 1.3 1 hist 0
+
+4 #RECO_En40_eta21.sumts_energy_Merge RECO_En40_eta21.eTotAllLC1 En40_eta21 RECO_En80_eta21.sumts_energy_Merge RECO_En80_eta21.eTotAllLC1 En80_eta21 RECO_En200_eta21.sumts_energy_Merge RECO_En200_eta21.eTotAllLC1 En200_eta21 RECO_En400_eta21.sumts_energy_Merge RECO_En400_eta21.eTotAllLC1 En400_eta21 eTotMerge_recoOverAll1_eta21 ;E^{tot}_{Merge}/E^{tot}_{AllLC1};Events 26 0. 1.3 1 hist 0
+
+4 #RECO_En75_eta27.sumts_energy_Merge RECO_En75_eta27.eTotAllLC1 En75_eta27 RECO_En150_eta27.sumts_energy_Merge RECO_En150_eta27.eTotAllLC1 En150_eta27 RECO_En375_eta27.sumts_energy_Merge RECO_En375_eta27.eTotAllLC1 En375_eta27 RECO_En750_eta27.sumts_energy_Merge RECO_En750_eta27.eTotAllLC1 En750_eta27 eTotMerge_recoOverAll1_eta27 ;E^{tot}_{Merge}/E^{tot}_{AllLC1};Events 26 0. 1.3 1 hist 0
+
+
+
+
+
+
+4 #RECO_En30_eta17.eTotAllLC1 SimFromCP_En30_eta17.cp_energy En30_eta17 RECO_En60_eta17.eTotAllLC1 SimFromCP_En60_eta17.cp_energy En60_eta17 RECO_En140_eta17.eTotAllLC1 SimFromCP_En140_eta17.cp_energy En140_eta17 RECO_En280_eta17.eTotAllLC1 SimFromCP_En280_eta17.cp_energy En280_eta17 eTot_AllOverCP_eta17 ;E^{tot}_{AllLC}/E^{CP};Events 26 0. 1.3 1 hist 0
+
+4 #RECO_En40_eta21.eTotAllLC1 SimFromCP_En40_eta21.cp_energy En40_eta21 RECO_En80_eta21.eTotAllLC1 SimFromCP_En80_eta21.cp_energy En80_eta21 RECO_En200_eta21.eTotAllLC1 SimFromCP_En200_eta21.cp_energy En200_eta21 RECO_En400_eta21.eTotAllLC1 SimFromCP_En400_eta21.cp_energy En400_eta21 eTot_AllOverCP_eta21 ;E^{tot}_{AllLC}/E^{CP};Events 26 0. 1.3 1 hist 0
+
+4 #RECO_En75_eta27.eTotAllLC1 SimFromCP_En75_eta27.cp_energy En75_eta27 RECO_En150_eta27.eTotAllLC1 SimFromCP_En150_eta27.cp_energy En150_eta27 RECO_En375_eta27.eTotAllLC1 SimFromCP_En375_eta27.cp_energy En375_eta27 RECO_En750_eta27.eTotAllLC1 SimFromCP_En750_eta27.cp_energy En750_eta27 eTot_AllOverCP_eta27 ;E^{tot}_{AllLC}/E^{CP};Events 26 0. 1.3 1 hist 0
+
+4 #RECO_En30_eta17.eTotAllLC2 RECO_En30_eta17.eTotAllLC1 En30_eta17 RECO_En60_eta17.eTotAllLC2 RECO_En60_eta17.eTotAllLC1 En60_eta17 RECO_En140_eta17.eTotAllLC2 RECO_En140_eta17.eTotAllLC1 En140_eta17 RECO_En280_eta17.eTotAllLC2 RECO_En280_eta17.eTotAllLC1 En280_eta17 eTot_All2OverAll_eta17 ;E^{tot}_{AllLC2}/E^{tot}_{AllLC};Events 26 0. 1.3 1 hist 0
+
+4 #RECO_En40_eta21.eTotAllLC2 RECO_En40_eta21.eTotAllLC1 En40_eta21 RECO_En80_eta21.eTotAllLC2 RECO_En80_eta21.eTotAllLC1 En80_eta21 RECO_En200_eta21.eTotAllLC2 RECO_En200_eta21.eTotAllLC1 En200_eta21 RECO_En400_eta21.eTotAllLC2 RECO_En400_eta21.eTotAllLC1 En400_eta21 eTot_All2OverAll_eta21 ;E^{tot}_{AllLC2}/E^{tot}_{AllLC};Events 26 0. 1.3 1 hist 0
+
+4 #RECO_En75_eta27.eTotAllLC2 RECO_En75_eta27.eTotAllLC1 En75_eta27 RECO_En150_eta27.eTotAllLC2 RECO_En150_eta27.eTotAllLC1 En150_eta27 RECO_En375_eta27.eTotAllLC2 RECO_En375_eta27.eTotAllLC1 En375_eta27 RECO_En750_eta27.eTotAllLC2 RECO_En750_eta27.eTotAllLC1 En750_eta27 eTot_All2OverAll_eta27 ;E^{tot}_{AllLC2}/E^{tot}_{AllLC};Events 26 0. 1.3 1 hist 0
+
+2 #RECO_En140_eta17.sumts_energy_CLUE3DHigh RECO_En140_eta17.eTotAllLC2 CLUE3DHigh RECO_En140_eta17.sumts_energy_Merge RECO_En140_eta17.eTotAllLC3 Merge eTot_recoOverAll_En140_eta17 ;E^{tot}_{Algo}/E^{tot}_{AllLC};Events 26 0. 1.3 1 hist 0
+
+2 #RECO_En140_eta17.nTS_CLUE3DHigh 1 CLUE3DHigh RECO_En140_eta17.nTS_Merge 1 Merge nTS_En140_eta17 ;nTS;Events 10 0 10 1 hist 0
+
+4 #RECO_En30_eta17.nTS_CLUE3DHigh 1 En30_eta17 RECO_En60_eta17.nTS_CLUE3DHigh 1 En60_eta17 RECO_En140_eta17.nTS_CLUE3DHigh 1 En140_eta17 RECO_En280_eta17.nTS_CLUE3DHigh 1 En280_eta17 nTS_CLUE3DHigh_eta17 ;nTS;Events 25 0 25 1 hist 0
+
+4 #RECO_En40_eta21.nTS_CLUE3DHigh 1 En40_eta21 RECO_En80_eta21.nTS_CLUE3DHigh 1 En80_eta21 RECO_En200_eta21.nTS_CLUE3DHigh 1 En200_eta21 RECO_En400_eta21.nTS_CLUE3DHigh 1 En400_eta21 nTS_CLUE3DHigh_eta21 ;nTS;Events 25 0 25 1 hist 0
+
+4 #RECO_En75_eta27.nTS_CLUE3DHigh 1 En75_eta27 RECO_En150_eta27.nTS_CLUE3DHigh 1 En150_eta27 RECO_En375_eta27.nTS_CLUE3DHigh 1 En375_eta27 RECO_En750_eta27.nTS_CLUE3DHigh 1 En750_eta27 nTS_CLUE3DHigh_eta27 ;nTS;Events 25 0 25 1 hist 0
+
+4 #RECO_En30_eta17.nTS_Merge 1 En30_eta17 RECO_En60_eta17.nTS_Merge 1 En60_eta17 RECO_En140_eta17.nTS_Merge 1 En140_eta17 RECO_En280_eta17.nTS_Merge 1 En280_eta17 nTS_Merge_eta17 ;nTS;Events 10 0 10 1 hist 0
+
+4 #RECO_En40_eta21.nTS_Merge 1 En40_eta21 RECO_En80_eta21.nTS_Merge 1 En80_eta21 RECO_En200_eta21.nTS_Merge 1 En200_eta21 RECO_En400_eta21.nTS_Merge 1 En400_eta21 nTS_Merge_eta21 ;nTS;Events 10 0 10 1 hist 0
+
+4 #RECO_En75_eta27.nTS_Merge 1 En75_eta27 RECO_En150_eta27.nTS_Merge 1 En150_eta27 RECO_En375_eta27.nTS_Merge 1 En375_eta27 RECO_En750_eta27.nTS_Merge 1 En750_eta27 nTS_Merge_eta27 ;nTS;Events 10 0 10 1 hist 0
+
+2 #RECO_En140_eta17.sumlc_energy_ECAL_CLUE3DHigh RECO_En140_eta17.eTotAllLC2_ECAL CLUE3DHigh RECO_En140_eta17.sumlc_energy_ECAL_Merge RECO_En140_eta17.eTotAllLC3_ECAL Merge eTotECAL_recoOverAll_En140_eta17 ;E^{EE}_{Algo}/E^{EE}_{AllLC};Events 100 0. 1.1 1 hist 0
+
+2 #RECO_En140_eta17.sumlc_energy_FHCAL_CLUE3DHigh RECO_En140_eta17.eTotAllLC2_FHCAL CLUE3DHigh RECO_En140_eta17.sumlc_energy_FHCAL_Merge RECO_En140_eta17.eTotAllLC3_FHCAL Merge eTotFHCAL_recoOverAll_En140_eta17 ;E^{FH}_{Algo}/E^{FH}_{AllLC};Events 100 0. 1.1 1 hist 0
+
+2 #RECO_En140_eta17.sumlc_energy_BHCAL_CLUE3DHigh RECO_En140_eta17.eTotAllLC2_BHCAL CLUE3DHigh RECO_En140_eta17.sumlc_energy_BHCAL_Merge RECO_En140_eta17.eTotAllLC3_BHCAL Merge eTotBHCAL_recoOverAll_En140_eta17 ;E^{BH}_{Algo}/E^{BH}_{AllLC};Events 100 0. 1.1 1 hist 0
+
+4 #RECO_En30_eta17.sumts_energy_CLUE3DHigh RECO_En30_eta17.eTotAllLC2 En30_eta17 RECO_En60_eta17.sumts_energy_CLUE3DHigh RECO_En60_eta17.eTotAllLC2 En60_eta17 RECO_En140_eta17.sumts_energy_CLUE3DHigh RECO_En140_eta17.eTotAllLC2 En140_eta17 RECO_En280_eta17.sumts_energy_CLUE3DHigh RECO_En280_eta17.eTotAllLC2 En280_eta17 eTotCLUE3D_recoOverAll_eta17 ;E^{tot}_{CLUE3DHigh}/E^{tot}_{AllLC2};Events 26 0. 1.3 1 hist 0
+
+4 #RECO_En40_eta21.sumts_energy_CLUE3DHigh RECO_En40_eta21.eTotAllLC2 En40_eta21 RECO_En80_eta21.sumts_energy_CLUE3DHigh RECO_En80_eta21.eTotAllLC2 En80_eta21 RECO_En200_eta21.sumts_energy_CLUE3DHigh RECO_En200_eta21.eTotAllLC2 En200_eta21 RECO_En400_eta21.sumts_energy_CLUE3DHigh RECO_En400_eta21.eTotAllLC2 En400_eta21 eTotCLUE3D_recoOverAll_eta21 ;E^{tot}_{CLUE3DHigh}/E^{tot}_{AllLC2};Events 26 0. 1.3 1 hist 0
+
+4 #RECO_En75_eta27.sumts_energy_CLUE3DHigh RECO_En75_eta27.eTotAllLC2 En75_eta27 RECO_En150_eta27.sumts_energy_CLUE3DHigh RECO_En150_eta27.eTotAllLC2 En150_eta27 RECO_En375_eta27.sumts_energy_CLUE3DHigh RECO_En375_eta27.eTotAllLC2 En375_eta27 RECO_En750_eta27.sumts_energy_CLUE3DHigh RECO_En750_eta27.eTotAllLC2 En750_eta27 eTotCLUE3D_recoOverAll_eta27 ;E^{tot}_{CLUE3DHigh}/E^{tot}_{AllLC2};Events 26 0. 1.3 1 hist 0
+
+4 #RECO_En30_eta17.sumts_energy_Merge RECO_En30_eta17.eTotAllLC3 En30_eta17 RECO_En60_eta17.sumts_energy_Merge RECO_En60_eta17.eTotAllLC3 En60_eta17 RECO_En140_eta17.sumts_energy_Merge RECO_En140_eta17.eTotAllLC3 En140_eta17 RECO_En280_eta17.sumts_energy_Merge RECO_En280_eta17.eTotAllLC3 En280_eta17 eTotMerge_recoOverAll_eta17 ;E^{tot}_{Merge}/E^{tot}_{AllLC3};Events 26 0. 1.3 1 hist 0
+
+4 #RECO_En40_eta21.sumts_energy_Merge RECO_En40_eta21.eTotAllLC3 En40_eta21 RECO_En80_eta21.sumts_energy_Merge RECO_En80_eta21.eTotAllLC3 En80_eta21 RECO_En200_eta21.sumts_energy_Merge RECO_En200_eta21.eTotAllLC3 En200_eta21 RECO_En400_eta21.sumts_energy_Merge RECO_En400_eta21.eTotAllLC3 En400_eta21 eTotMerge_recoOverAll_eta21 ;E^{tot}_{Merge}/E^{tot}_{AllLC3};Events 26 0. 1.3 1 hist 0
+
+4 #RECO_En75_eta27.sumts_energy_Merge RECO_En75_eta27.eTotAllLC3 En75_eta27 RECO_En150_eta27.sumts_energy_Merge RECO_En150_eta27.eTotAllLC3 En150_eta27 RECO_En375_eta27.sumts_energy_Merge RECO_En375_eta27.eTotAllLC3 En375_eta27 RECO_En750_eta27.sumts_energy_Merge RECO_En750_eta27.eTotAllLC3 En750_eta27 eTotMerge_recoOverAll_eta27 ;E^{tot}_{Merge}/E^{tot}_{AllLC3};Events 26 0. 1.3 1 hist 0
+
+4 #RECO_En30_eta17.sumlc_energy_ECAL_CLUE3DHigh RECO_En30_eta17.eTotAllLC2_ECAL En30_eta17 RECO_En60_eta17.sumlc_energy_ECAL_CLUE3DHigh RECO_En60_eta17.eTotAllLC2_ECAL En60_eta17 RECO_En140_eta17.sumlc_energy_ECAL_CLUE3DHigh RECO_En140_eta17.eTotAllLC2_ECAL En140_eta17 RECO_En280_eta17.sumlc_energy_ECAL_CLUE3DHigh RECO_En280_eta17.eTotAllLC2_ECAL En280_eta17 eTotECALCLUE3D_recoOverAll_eta17 ;E^{EE}_{CLUE3DHigh}/E^{EE}_{AllLC2};Events 26 0. 1.3 1 hist 0
+
+4 #RECO_En40_eta21.sumlc_energy_ECAL_CLUE3DHigh RECO_En40_eta21.eTotAllLC2_ECAL En40_eta21 RECO_En80_eta21.sumlc_energy_ECAL_CLUE3DHigh RECO_En80_eta21.eTotAllLC2_ECAL En80_eta21 RECO_En200_eta21.sumlc_energy_ECAL_CLUE3DHigh RECO_En200_eta21.eTotAllLC2_ECAL En200_eta21 RECO_En400_eta21.sumlc_energy_ECAL_CLUE3DHigh RECO_En400_eta21.eTotAllLC2_ECAL En400_eta21 eTotECALCLUE3D_recoOverAll_eta21 ;E^{EE}_{CLUE3DHigh}/E^{EE}_{AllLC2};Events 26 0. 1.3 1 hist 0
+
+4 #RECO_En75_eta27.sumlc_energy_ECAL_CLUE3DHigh RECO_En75_eta27.eTotAllLC2_ECAL En75_eta27 RECO_En150_eta27.sumlc_energy_ECAL_CLUE3DHigh RECO_En150_eta27.eTotAllLC2_ECAL En150_eta27 RECO_En375_eta27.sumlc_energy_ECAL_CLUE3DHigh RECO_En375_eta27.eTotAllLC2_ECAL En375_eta27 RECO_En750_eta27.sumlc_energy_ECAL_CLUE3DHigh RECO_En750_eta27.eTotAllLC2_ECAL En750_eta27 eTotECALCLUE3D_recoOverAll_eta27 ;E^{EE}_{CLUE3DHigh}/E^{EE}_{AllLC2};Events 26 0. 1.3 1 hist 0
+
+4 #RECO_En30_eta17.sumlc_energy_ECAL_Merge RECO_En30_eta17.eTotAllLC3_ECAL En30_eta17 RECO_En60_eta17.sumlc_energy_ECAL_Merge RECO_En60_eta17.eTotAllLC3_ECAL En60_eta17 RECO_En140_eta17.sumlc_energy_ECAL_Merge RECO_En140_eta17.eTotAllLC3_ECAL En140_eta17 RECO_En280_eta17.sumlc_energy_ECAL_Merge RECO_En280_eta17.eTotAllLC3_ECAL En280_eta17 eTotECALMerge_recoOverAll_eta17 ;E^{EE}_{Merge}/E^{EE}_{AllLC3};Events 26 0. 1.3 1 hist 0
+
+4 #RECO_En40_eta21.sumlc_energy_ECAL_Merge RECO_En40_eta21.eTotAllLC3_ECAL En40_eta21 RECO_En80_eta21.sumlc_energy_ECAL_Merge RECO_En80_eta21.eTotAllLC3_ECAL En80_eta21 RECO_En200_eta21.sumlc_energy_ECAL_Merge RECO_En200_eta21.eTotAllLC3_ECAL En200_eta21 RECO_En400_eta21.sumlc_energy_ECAL_Merge RECO_En400_eta21.eTotAllLC3_ECAL En400_eta21 eTotECALMerge_recoOverAll_eta21 ;E^{EE}_{Merge}/E^{EE}_{AllLC3};Events 26 0. 1.3 1 hist 0
+
+4 #RECO_En75_eta27.sumlc_energy_ECAL_Merge RECO_En75_eta27.eTotAllLC3_ECAL En75_eta27 RECO_En150_eta27.sumlc_energy_ECAL_Merge RECO_En150_eta27.eTotAllLC3_ECAL En150_eta27 RECO_En375_eta27.sumlc_energy_ECAL_Merge RECO_En375_eta27.eTotAllLC3_ECAL En375_eta27 RECO_En750_eta27.sumlc_energy_ECAL_Merge RECO_En750_eta27.eTotAllLC3_ECAL En750_eta27 eTotECALMerge_recoOverAll_eta27 ;E^{EE}_{Merge}/E^{EE}_{AllLC3};Events 26 0. 1.3 1 hist 0
+
+4 #RECO_En30_eta17.sumlc_energy_FHCAL_CLUE3DHigh RECO_En30_eta17.eTotAllLC2_FHCAL En30_eta17 RECO_En60_eta17.sumlc_energy_FHCAL_CLUE3DHigh RECO_En60_eta17.eTotAllLC2_FHCAL En60_eta17 RECO_En140_eta17.sumlc_energy_FHCAL_CLUE3DHigh RECO_En140_eta17.eTotAllLC2_FHCAL En140_eta17 RECO_En280_eta17.sumlc_energy_FHCAL_CLUE3DHigh RECO_En280_eta17.eTotAllLC2_FHCAL En280_eta17 eTotFHCALCLUE3D_recoOverAll_eta17 ;E^{FH}_{CLUE3DHigh}/E^{FH}_{AllLC2};Events 26 0. 1.3 1 hist 0
+
+4 #RECO_En40_eta21.sumlc_energy_FHCAL_CLUE3DHigh RECO_En40_eta21.eTotAllLC2_FHCAL En40_eta21 RECO_En80_eta21.sumlc_energy_FHCAL_CLUE3DHigh RECO_En80_eta21.eTotAllLC2_FHCAL En80_eta21 RECO_En200_eta21.sumlc_energy_FHCAL_CLUE3DHigh RECO_En200_eta21.eTotAllLC2_FHCAL En200_eta21 RECO_En400_eta21.sumlc_energy_FHCAL_CLUE3DHigh RECO_En400_eta21.eTotAllLC2_FHCAL En400_eta21 eTotFHCALCLUE3D_recoOverAll_eta21 ;E^{FH}_{CLUE3DHigh}/E^{FH}_{AllLC2};Events 26 0. 1.3 1 hist 0
+
+4 #RECO_En75_eta27.sumlc_energy_FHCAL_CLUE3DHigh RECO_En75_eta27.eTotAllLC2_FHCAL En75_eta27 RECO_En150_eta27.sumlc_energy_FHCAL_CLUE3DHigh RECO_En150_eta27.eTotAllLC2_FHCAL En150_eta27 RECO_En375_eta27.sumlc_energy_FHCAL_CLUE3DHigh RECO_En375_eta27.eTotAllLC2_FHCAL En375_eta27 RECO_En750_eta27.sumlc_energy_FHCAL_CLUE3DHigh RECO_En750_eta27.eTotAllLC2_FHCAL En750_eta27 eTotFHCALCLUE3D_recoOverAll_eta27 ;E^{FH}_{CLUE3DHigh}/E^{FH}_{AllLC2};Events 26 0. 1.3 1 hist 0
+
+4 #RECO_En30_eta17.sumlc_energy_FHCAL_Merge RECO_En30_eta17.eTotAllLC3_FHCAL En30_eta17 RECO_En60_eta17.sumlc_energy_FHCAL_Merge RECO_En60_eta17.eTotAllLC3_FHCAL En60_eta17 RECO_En140_eta17.sumlc_energy_FHCAL_Merge RECO_En140_eta17.eTotAllLC3_FHCAL En140_eta17 RECO_En280_eta17.sumlc_energy_FHCAL_Merge RECO_En280_eta17.eTotAllLC3_FHCAL En280_eta17 eTotFHCALMerge_recoOverAll_eta17 ;E^{FH}_{Merge}/E^{FH}_{AllLC3};Events 26 0. 1.3 1 hist 0
+
+4 #RECO_En40_eta21.sumlc_energy_FHCAL_Merge RECO_En40_eta21.eTotAllLC3_FHCAL En40_eta21 RECO_En80_eta21.sumlc_energy_FHCAL_Merge RECO_En80_eta21.eTotAllLC3_FHCAL En80_eta21 RECO_En200_eta21.sumlc_energy_FHCAL_Merge RECO_En200_eta21.eTotAllLC3_FHCAL En200_eta21 RECO_En400_eta21.sumlc_energy_FHCAL_Merge RECO_En400_eta21.eTotAllLC3_FHCAL En400_eta21 eTotFHCALMerge_recoOverAll_eta21 ;E^{FH}_{Merge}/E^{FH}_{AllLC3};Events 26 0. 1.3 1 hist 0
+
+4 #RECO_En75_eta27.sumlc_energy_FHCAL_Merge RECO_En75_eta27.eTotAllLC3_FHCAL En75_eta27 RECO_En150_eta27.sumlc_energy_FHCAL_Merge RECO_En150_eta27.eTotAllLC3_FHCAL En150_eta27 RECO_En375_eta27.sumlc_energy_FHCAL_Merge RECO_En375_eta27.eTotAllLC3_FHCAL En375_eta27 RECO_En750_eta27.sumlc_energy_FHCAL_Merge RECO_En750_eta27.eTotAllLC3_FHCAL En750_eta27 eTotFHCALMerge_recoOverAll_eta27 ;E^{FH}_{Merge}/E^{FH}_{AllLC3};Events 26 0. 1.3 1 hist 0
+
+4 #RECO_En30_eta17.sumlc_energy_BHCAL_CLUE3DHigh RECO_En30_eta17.eTotAllLC2_BHCAL En30_eta17 RECO_En60_eta17.sumlc_energy_BHCAL_CLUE3DHigh RECO_En60_eta17.eTotAllLC2_BHCAL En60_eta17 RECO_En140_eta17.sumlc_energy_BHCAL_CLUE3DHigh RECO_En140_eta17.eTotAllLC2_BHCAL En140_eta17 RECO_En280_eta17.sumlc_energy_BHCAL_CLUE3DHigh RECO_En280_eta17.eTotAllLC2_BHCAL En280_eta17 eTotBHCALCLUE3D_recoOverAll_eta17 ;E^{BH}_{CLUE3DHigh}/E^{BH}_{AllLC2};Events 26 0. 1.3 1 hist 0
+
+4 #RECO_En40_eta21.sumlc_energy_BHCAL_CLUE3DHigh RECO_En40_eta21.eTotAllLC2_BHCAL En40_eta21 RECO_En80_eta21.sumlc_energy_BHCAL_CLUE3DHigh RECO_En80_eta21.eTotAllLC2_BHCAL En80_eta21 RECO_En200_eta21.sumlc_energy_BHCAL_CLUE3DHigh RECO_En200_eta21.eTotAllLC2_BHCAL En200_eta21 RECO_En400_eta21.sumlc_energy_BHCAL_CLUE3DHigh RECO_En400_eta21.eTotAllLC2_BHCAL En400_eta21 eTotBHCALCLUE3D_recoOverAll_eta21 ;E^{BH}_{CLUE3DHigh}/E^{BH}_{AllLC2};Events 26 0. 1.3 1 hist 0
+
+4 #RECO_En75_eta27.sumlc_energy_BHCAL_CLUE3DHigh RECO_En75_eta27.eTotAllLC2_BHCAL En75_eta27 RECO_En150_eta27.sumlc_energy_BHCAL_CLUE3DHigh RECO_En150_eta27.eTotAllLC2_BHCAL En150_eta27 RECO_En375_eta27.sumlc_energy_BHCAL_CLUE3DHigh RECO_En375_eta27.eTotAllLC2_BHCAL En375_eta27 RECO_En750_eta27.sumlc_energy_BHCAL_CLUE3DHigh RECO_En750_eta27.eTotAllLC2_BHCAL En750_eta27 eTotBHCALCLUE3D_recoOverAll_eta27 ;E^{BH}_{CLUE3DHigh}/E^{BH}_{AllLC2};Events 26 0. 1.3 1 hist 0
+
+4 #RECO_En30_eta17.sumlc_energy_BHCAL_Merge RECO_En30_eta17.eTotAllLC3_BHCAL En30_eta17 RECO_En60_eta17.sumlc_energy_BHCAL_Merge RECO_En60_eta17.eTotAllLC3_BHCAL En60_eta17 RECO_En140_eta17.sumlc_energy_BHCAL_Merge RECO_En140_eta17.eTotAllLC3_BHCAL En140_eta17 RECO_En280_eta17.sumlc_energy_BHCAL_Merge RECO_En280_eta17.eTotAllLC3_BHCAL En280_eta17 eTotBHCALMerge_recoOverAll_eta17 ;E^{BH}_{Merge}/E^{BH}_{AllLC3};Events 26 0. 1.3 1 hist 0
+
+4 #RECO_En40_eta21.sumlc_energy_BHCAL_Merge RECO_En40_eta21.eTotAllLC3_BHCAL En40_eta21 RECO_En80_eta21.sumlc_energy_BHCAL_Merge RECO_En80_eta21.eTotAllLC3_BHCAL En80_eta21 RECO_En200_eta21.sumlc_energy_BHCAL_Merge RECO_En200_eta21.eTotAllLC3_BHCAL En200_eta21 RECO_En400_eta21.sumlc_energy_BHCAL_Merge RECO_En400_eta21.eTotAllLC3_BHCAL En400_eta21 eTotBHCALMerge_recoOverAll_eta21 ;E^{BH}_{Merge}/E^{BH}_{AllLC3};Events 26 0. 1.3 1 hist 0
+
+4 #RECO_En75_eta27.sumlc_energy_BHCAL_Merge RECO_En75_eta27.eTotAllLC3_BHCAL En75_eta27 RECO_En150_eta27.sumlc_energy_BHCAL_Merge RECO_En150_eta27.eTotAllLC3_BHCAL En150_eta27 RECO_En375_eta27.sumlc_energy_BHCAL_Merge RECO_En375_eta27.eTotAllLC3_BHCAL En375_eta27 RECO_En750_eta27.sumlc_energy_BHCAL_Merge RECO_En750_eta27.eTotAllLC3_BHCAL En750_eta27 eTotBHCALMerge_recoOverAll_eta27 ;E^{BH}_{Merge}/E^{BH}_{AllLC3};Events 26 0. 1.3 1 hist 0

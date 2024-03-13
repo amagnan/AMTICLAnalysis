@@ -14,6 +14,7 @@
 #include "TF1.h"
 #include "TH1D.h"
 #include "TH2F.h"
+#include "TF1.h"
 #include "TLatex.h"
 #include "TLine.h"
 #include "TStyle.h"
@@ -600,7 +601,7 @@ TH1F* makePlot(TChain *tree,
   if (hTmp) hTmp->Delete();
 
   gROOT->cd();
-  
+  myc->SetTopMargin(0.1);
   TH1F *myhist = new TH1F(label.str().c_str(),title.c_str(),nBins,binMin,binMax);
   
   tree->Draw((var+">>"+label.str()).c_str(),cut.c_str());
@@ -677,12 +678,17 @@ int makePlot2D(TChain *tree,
 	       const unsigned nBinsY,
 	       double binYMin,
 	       double binYMax,
+	       const bool doLogx,
+	       const bool doLogy,
 	       const bool doLogz,
 	       std::string drawOption){
   
   myc->cd();
+  myc->SetRightMargin(0.2);
   //gStyle->SetOptStat("eMRuo");
   gStyle->SetOptStat(0);
+  gPad->SetLogx(doLogx);
+  gPad->SetLogy(doLogy);
   gPad->SetLogz(doLogz);
   
   
@@ -717,10 +723,22 @@ int makePlot2D(TChain *tree,
   std::ostringstream histstat;
   histstat << "Nsel=" << myhist->Integral();
   lat.DrawLatexNDC(0.01,0.01,histstat.str().c_str());
+
+  //TLine *l1 = new TLine(aP.binMinX,0.4,aP.binMaxX,0.4);
+  TLine *l1 = new TLine(0.4,binYMin,0.4,binYMax);
+  l1->SetLineColor(6);
+  l1->SetLineWidth(3);
+  l1->Draw("same");
+
+  TF1 *f1 = new TF1("f1","x",binXMin,binXMax);
+  f1->SetLineColor(6);
+  f1->SetLineWidth(3);
+  f1->Draw("same");
   
   myc->Update();
   myc->Print((plotDir+"/"+varShort+cutShort+".pdf").c_str());
   myc->Print((plotDir+"/"+varShort+cutShort+".png").c_str());
+  myc->Print((plotDir+"/"+varShort+cutShort+".root").c_str());
   
   
   return 0;

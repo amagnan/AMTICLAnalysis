@@ -14,6 +14,7 @@ int myColor(const unsigned idx){
   else if (idx<8) return idx+2;
   else if (idx<13) return kRed+idx-10;
   else if (idx<18) return kCyan+idx-15;
+  return kGray;
 }
 
 int myMarker(const unsigned idx){
