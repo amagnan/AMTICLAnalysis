@@ -28,7 +28,7 @@ void analyze() {
   std::string path = "/eos/cms/store/group/dpg_hgcal/comm_hgcal/bainbrid/";
   path += "Photons/samples/FineCalo/CloseByPhotons/";
   std::vector<std::string> files;
-  for ( int i = 0; i<100; ++i ) {
+  for ( int i = 0; i<1; ++i ) {
     std::stringstream ss;
     ss << path << "step3ticl_pt50_eta21_run" << i << ".root";
     files.push_back(ss.str());
